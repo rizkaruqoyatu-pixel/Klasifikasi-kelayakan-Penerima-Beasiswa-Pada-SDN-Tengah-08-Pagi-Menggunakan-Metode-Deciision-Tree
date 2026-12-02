@@ -1,0 +1,14 @@
+public class Pengguna {
+    private int id;
+    private String nama;
+    private String username;
+    private String password;
+
+    public boolean login() {
+        return true;
+    }
+
+    public void logout() {
+        System.out.println("Logout berhasil");
+    }
+}
