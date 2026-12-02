@@ -1,0 +1,12 @@
+public class KepalaSekolah {
+    private int id;
+    private String nama;
+
+    public void lihatHasilKlasifikasi() {
+        System.out.println("Melihat hasil klasifikasi");
+    }
+
+    public void cetakLaporan() {
+        System.out.println("Mencetak laporan");
+    }
+}
