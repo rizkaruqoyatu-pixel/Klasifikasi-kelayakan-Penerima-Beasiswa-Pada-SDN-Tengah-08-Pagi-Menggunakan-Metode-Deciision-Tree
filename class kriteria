@@ -1,0 +1,13 @@
+public class Kriteria {
+    private int id_kriteria;
+    private String nama_kriteria;
+    private double bobot;
+
+    public void tambahKriteria() {
+        System.out.println("Menambahkan kriteria");
+    }
+
+    public void ubahKriteria() {
+        System.out.println("Mengubah kriteria");
+    }
+}
