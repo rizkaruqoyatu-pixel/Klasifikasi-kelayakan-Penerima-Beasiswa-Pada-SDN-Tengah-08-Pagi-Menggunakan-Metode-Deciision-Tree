@@ -1,0 +1,9 @@
+public class Laporan {
+    private int id_laporan;
+    private String periode;
+    private double tanggal_cetak;
+
+    public void cetakLaporan() {
+        System.out.println("Mencetak laporan");
+    }
+}
