@@ -1,0 +1,18 @@
+public class Admin extends Pengguna {
+
+    public void kelolaDataSiswa() {
+        System.out.println("Mengelola data siswa");
+    }
+
+    public void kelolaKriteria() {
+        System.out.println("Mengelola kriteria");
+    }
+
+    public void prosesKlasifikasi() {
+        System.out.println("Memproses klasifikasi");
+    }
+
+    public void cetakLaporan() {
+        System.out.println("Mencetak laporan");
+    }
+}
