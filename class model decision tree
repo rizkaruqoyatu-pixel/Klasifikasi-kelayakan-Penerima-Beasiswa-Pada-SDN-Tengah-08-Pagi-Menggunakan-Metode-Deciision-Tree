@@ -1,0 +1,15 @@
+import java.time.LocalDate;
+
+public class ModelDecisionTree {
+    private int id_model;
+    private LocalDate tanggal_latih;
+    private double akurasi;
+
+    public void latihModel() {
+        System.out.println("Melatih model Decision Tree");
+    }
+
+    public String prediksi() {
+        return "Hasil prediksi";
+    }
+}
