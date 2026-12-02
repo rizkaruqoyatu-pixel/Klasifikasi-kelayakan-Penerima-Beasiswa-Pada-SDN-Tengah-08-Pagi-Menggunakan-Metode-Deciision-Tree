@@ -1,0 +1,9 @@
+public class DataLatih {
+    private int id_data;
+    private String nilai_kriteria;
+    private String label;
+
+    public void tambahData() {
+        System.out.println("Menambahkan data latih");
+    }
+}
