@@ -1,0 +1,14 @@
+public class Siswa extends Pengguna {
+    private int id_siswa;
+    private String nama;
+    private String kelas;
+    private String nilai;
+
+    public void inputData() {
+        System.out.println("Menginput data siswa");
+    }
+
+    public String lihatStatus() {
+        return "Status siswa";
+    }
+}
