@@ -1,0 +1,12 @@
+import java.time.LocalDate;
+
+public class HasilKlasifikasi {
+    private int id_hasil;
+    private int id_siswa;
+    private String status;
+    private LocalDate tanggal;
+
+    public void simpanHasil() {
+        System.out.println("Menyimpan hasil klasifikasi");
+    }
+}
